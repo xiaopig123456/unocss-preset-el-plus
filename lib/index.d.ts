@@ -1,0 +1,21 @@
+type presetOptions = {
+    namespace?: string;
+    types?: string[];
+    bg?: string[];
+    text?: string[];
+    border?: string[];
+    fill?: string[];
+    overlay?: string[];
+    mask?: string[];
+    zIndex?: string[];
+    duration?: string[];
+    transition?: string[];
+    componentSize?: string[];
+    borderRadius?: string[];
+    fontSize?: string[];
+    boxShadow?: string[];
+    transitionFunction?: string[];
+    breakpoint?: Record<string, string>;
+};
+declare const _default: import('unocss').PresetFactory<object, presetOptions>;
+export default _default;

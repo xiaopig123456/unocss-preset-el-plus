@@ -1,0 +1,21 @@
+# 忽略目录
+.idea
+.vscode
+.history
+packages/
+public/
+node_modules/
+src/
+# 忽略指定文件
+.editorconfig
+.gitattributes
+.gitignore
+.prettierrc.json
+env.d.ts
+index.html
+package-lock.json
+tsconfig.json
+tsconfig.node.json
+tsconfig.app.json
+uno.config.ts
+vite.config.ts
